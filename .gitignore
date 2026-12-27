@@ -4,3 +4,7 @@ __pycache__/
 .env
 *.bak.ipynb
 *_output.ipynb
+.pytest_cache/
+df_horizon_results.csv
+custom_calendar_month_1.csv
+exports/

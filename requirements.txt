@@ -1,0 +1,11 @@
+pandas
+numpy
+matplotlib
+seaborn
+scipy
+ipywidgets
+jupyter
+nbclient
+nbformat
+ipykernel
+pytest
